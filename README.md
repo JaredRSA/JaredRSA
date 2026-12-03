@@ -1,5 +1,5 @@
 # 💫 About Me:
-I've been working as full stack developer at Webtonic Solutions for 2+ years.<br>Working on large scale applications that are utilized in over 80 countries.<br>I have 3 certifications for AWS: <br> - DevOps Engineer Professional <br> - Developer Associate <br> - Cloud Practitioner <br> - AI Practitioner
+I've been working as full stack developer at Webtonic Solutions for 3+ years.<br>Working on large scale applications that are utilized in over 80 countries.<br>I have 4 certifications for AWS: <br> - DevOps Engineer Professional <br> - Developer Associate <br> - Cloud Practitioner <br> - AI Practitioner
 
 
 # 💻 Tech Stack:
